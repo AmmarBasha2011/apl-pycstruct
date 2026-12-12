@@ -1,0 +1,20 @@
+{
+  "name": "pycstruct",
+  "package": "pycstruct",
+  "version": "1.0.0",
+  "title": "مكتبة pycstruct للغة APL",
+  "description": "مكتبة pycstruct للغة APL. كلمات عربية للغة APL تلف حزمة pycstruct.",
+  "entry": "pycstruct_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pycstruct"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pycstruct"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pycstruct"
+}
